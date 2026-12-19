@@ -1,5 +1,6 @@
 @echo off
 setlocal
+cd /d "%~dp0"
 echo ============================================
 echo   SmartPark - Compile and Run (Java Swing)
 echo ============================================
@@ -13,7 +14,15 @@ if errorlevel 1 (
 
 if not exist out mkdir out
 
-powershell -NoProfile -Command "Get-ChildItem -Path src -Filter *.java -Recurse | ForEach-Object { '\"' + $_.FullName + '\"' } | Set-Content -Encoding ASCII sources.txt"
+set "BASE=%CD%\"
+(for /r src %%F in (*.java) do (
+    set "P=%%F"
+    setlocal enabledelayedexpansion
+    set "P=!P:%BASE%=!"
+    set "P=!P:\=/!"
+    echo "!P!"
+    endlocal
+)) > sources.txt
 javac -encoding UTF-8 -d out @sources.txt
 if errorlevel 1 (
     echo [ERROR] Compilation failed.

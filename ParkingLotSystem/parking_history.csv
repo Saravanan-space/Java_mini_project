@@ -1,0 +1,7 @@
+TicketID,SlotID,VehicleType,RegNo,Owner,EntryTime,ExitTime,DurationMin,ParkingFee,AddOnFee,GST,TotalAmount,Policy,PaymentMethod
+SP-1005,F1-TW-02,Two-Wheeler,KA51JK8821,Vikram Reddy,19-Dec-2026 08:31 pm,19-Dec-2026 08:43 pm,11,0.00,0.00,0.00,0.00,Standard Weekday,UPI
+SP-1006,F1-CR-03,Car,KA05ME3231,Sri Mahamuni,19-Dec-2026 08:42 pm,19-Dec-2026 08:52 pm,10,0.00,0.00,0.00,0.00,Standard Weekday,UPI
+SP-1008,F1-CR-03,Car,KS092JSSSH,SJSUSHS,19-Dec-2026 08:45 pm,19-Dec-2026 08:55 pm,10,0.00,0.00,0.00,0.00,Standard Weekday,Cash
+SP-1001,F1-TW-01,Two-Wheeler,KA01MH2045,Aarav Sharma,19-Dec-2026 06:26 pm,19-Dec-2026 08:56 pm,150,35.00,10.00,8.10,53.10,Standard Weekday,UPI
+SP-1010,F2-CR-02,Car,KSAWSUWHDUIH,dwbdwbwd,19-Dec-2026 08:49 pm,19-Dec-2026 11:19 pm,150,90.00,0.00,16.20,106.20,Standard Weekday,UPI
+SP-1002,F1-CR-01,Car,KA05NB7788,Priya Nair,19-Dec-2026 05:31 pm,19-Dec-2026 08:01 pm,150,90.00,0.00,16.20,106.20,Standard Weekday,UPI
